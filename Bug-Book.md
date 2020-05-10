@@ -1,6 +1,7 @@
 ### `RuntimeWarning: coroutine was never awaited`
 #### Error Message
 ```
+$ python test_song_scrounger.py
 ~/.virtualenvs/song_scrounger/lib/python3.7/site-packages/spotify/client.py:164: RuntimeWarning: coroutine 'WrappedUser.__await__' was never awaited
   return await User.from_token(self, token)
 RuntimeWarning: Enable tracemalloc to get the object allocation traceback
