@@ -5,4 +5,10 @@ I started this project to help me create playlists from songs mentioned in a dra
 * **Educational**: learn about Python, packaging, maybe web crawling, etc.
 
 ### Idea Catch-All
+#### Web Scraping and Data Collection
 The component(s) in this project for parsing documents for songs could be its own package/project. For example, the component could be expanded to find adjectives used to describe albums, artists, and songs. This could be useful if an end user wants to explore music under the label "psychedlic rock". Instead of only returning song/album names, the document parser could also return info about the adjectives used to describe them.
+
+#### Non-Music Specific
+I might want something that finds me books and gives me summaries so I can see if I might be interested in reading them. It might be useful for keeping up with new releases, or for finding out what books are causing conversation in little pockets of the internet, or for finding books that are often mentioned alongside another book that I already know and like.
+
+In that case, some of the code might be similar, perhaps even reusable. Thinking about it this way would be a good way to figure out how to design the various modules and designate responsibilities.
