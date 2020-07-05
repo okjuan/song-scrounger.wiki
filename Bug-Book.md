@@ -1,4 +1,36 @@
-### Song Scrounger Package V0.1.x
+## Song Scrounger Package V0.1.x
+### Test Case [Rock 'n' Roll Deep Cuts](https://www.cleveland.com/life-and-culture/erry-2018/10/e019f375311818/rock-roll-hall-of-fame-deep-cu.html)
+July 5 2020
+#### All causes of confusion
+- quoted non-song: e.g. album, non-music entity
+- matching artist only named in different contexts
+- (IMPORTANT) “Miami 2017 (See the Lights Go Out on Broadway)”
+- (IMPORTANT) November Rain by Guns ’N Roses not detected
+- (IMPORTANT) song “Jesus” missed altogether
+- (IMPORTANT) accent on song title (Hit by Varese)
+- (IMPORTANT) “D.O.A.” by Van Halen confused because of last period
+- (IMPORTANT) “Moonage Daydream” by Eagles of Death Metal should not be matched
+- (IMPORTANT) “Born Under Punches (The Heart Goes On)” not matched
+- (IMPORTANT) “The Rain Song” by Andre Chaves should not have been matched
+- (IMPORTANT) “Running to Stand Still” by Andi Starr should not have been matched
+- (IMPORTANT) “Here, There and Everywhere” by George Shearing shouldn’t have matched
+- (IMPORTANT) “’Til I Die” by Beach Boys not found!!
+- (IMPORTANT) Weird quote marks not recognized
+- (IMPORTANT) “Bad” not found to be by U2
+- two version of Tom Petty song, with slightly different artist names
+- song named twice, but only once with its artist => 1+ versions included with false artist match
+    - (e.g. artist named “First” detected as possible author of song “Isolation”)
+- B-Boy Bouillabaise
+- Typos in article
+  - Working instead of Workin’
+- two version exist… maybe one is explicit? idk (Stevie Wonder The Songs of Key Life” 
+
+Mitigation Ideas
+- Look for matching albums before reducing by popularity
+- Support a “strict” mode of sorts for cases when the text explicitly lists songs with their artists on the same line. (e.g. https://www.cleveland.com/life-and-culture/erry-2018/10/e019f375311818/rock-roll-hall-of-fame-deep-cu.html)
+
+
+### Test Case [History of Rock 'n' Roll Ch 4](http://www.dntownsend.com/Site/Rock/4unrest.htm)
 Problems observed from testing on [this webpage](http://www.dntownsend.com/Site/Rock/4unrest.htm) as the input file:
 Extraneous info in song name
 - only one Rolling Stones song found...
