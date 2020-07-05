@@ -29,6 +29,7 @@ Mitigation Ideas
 - Look for matching albums before reducing by popularity
 - Support a “strict” mode of sorts for cases when the text explicitly lists songs with their artists on the same line. (e.g. https://www.cleveland.com/life-and-culture/erry-2018/10/e019f375311818/rock-roll-hall-of-fame-deep-cu.html)
 
+---
 
 ### Test Case [History of Rock 'n' Roll Ch 4](http://www.dntownsend.com/Site/Rock/4unrest.htm)
 Problems observed from testing on [this webpage](http://www.dntownsend.com/Site/Rock/4unrest.htm) as the input file:
@@ -53,6 +54,8 @@ things to do
 - takes.. kinda long? wonder how much it'd help to look only in current paragraph at first
 - return more song data to use as discernment criteria e.g. popularity
 - figure out why I got an empty result for a song name (no spotify URIs)
+
+---
 
 ### `RuntimeWarning: coroutine was never awaited`
 #### Breaking Changes
